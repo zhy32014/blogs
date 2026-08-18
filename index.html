@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>像素灾厄 · CALAMITY PIXEL · 技术博客</title>
+</head>
+<body>
+
+<!-- 像素太阳 · 索琳 SOLARELL -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="pxSun" viewBox="0 0 24 24" shape-rendering="crispEdges">
+    <rect x="11" y="0" width="2" height="7" fill="#f2c14e"/>
+    <rect x="11" y="17" width="2" height="7" fill="#f2c14e"/>
+    <rect x="0" y="11" width="7" height="2" fill="#f2c14e"/>
+    <rect x="17" y="11" width="7" height="2" fill="#f2c14e"/>
+    <rect x="0" y="0" width="3" height="3" fill="#f2c14e"/>
+    <rect x="21" y="0" width="3" height="3" fill="#f2c14e"/>
+    <rect x="0" y="21" width="3" height="3" fill="#f2c14e"/>
+    <rect x="21" y="21" width="3" height="3" fill="#f2c14e"/>
+    <rect x="11" y="4" width="2" height="3" fill="#e8912d"/>
+    <rect x="11" y="17" width="2" height="3" fill="#e8912d"/>
+    <rect x="4" y="11" width="3" height="2" fill="#e8912d"/>
+    <rect x="17" y="11" width="3" height="2" fill="#e8912d"/>
+    <rect x="8" y="8" width="8" height="8" fill="#ffe08a"/>
+    <rect x="10" y="10" width="4" height="4" fill="#fff4c2"/>
+  </symbol>
+</svg>
+
+<div id="splash">
+  <div class="splash-inner">
+    <div class="splash-title">像素灾厄</div>
+    <div class="splash-sub">GENERATING WORLD · 正在生成世界</div>
+    <div class="load-bar"><i></i></div>
+    <div><button class="enter-btn" id="enterBtn">▶ 进入世界 / ENTER</button></div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="stars"></div>
+  <div class="topbar">
+    <div class="logo">
+      <svg class="sun px"><use href="#pxSun"/></svg>
+      <span class="word"><b>像素灾厄</b><small>CALAMITY PIXEL · TECH BLOG</small></span>
+    </div>
+    <nav>
+      <a class="active" href="#">首页</a>
+      <a href="#posts">文章</a>
+      <a href="#">归档</a>
+      <a href="#">关于</a>
+    </nav>
+    <button class="dn-toggle" id="dnToggle" title="切换昼夜">DAY</button>
+  </div>
+
+  <svg class="sun px"><use href="#pxSun"/></svg>
+  <div class="kicker">CALAMITY × PIXEL · 灾厄模组 × 泰拉瑞亚像素</div>
+  <h1>像素灾厄</h1>
+  <div class="en">CALAMITY PIXEL</div>
+  <p class="lead">一个带点游戏味的<b>技术博客</b>。记录前端、工程，以及那些值得被写下来的代码片段。</p>
+  <div class="cta">
+    <a class="btn" href="#posts">▸ 阅读文章</a>
+    <a class="btn ghost" href="#featured">◆ 置顶文章</a>
+  </div>
+  <div class="guardian">本站守护者 · <b>太阳女神 索琳 SOLARELL</b></div>
+
+  <!-- 余烬 -->
+  <span class="ember g" style="left:8%;animation-duration:14s;animation-delay:0s"></span>
+  <span class="ember" style="left:20%;animation-duration:19s;animation-delay:2s"></span>
+  <span class="ember g" style="left:33%;animation-duration:16s;animation-delay:5s"></span>
+  <span class="ember r" style="left:46%;animation-duration:13s;animation-delay:1s"></span>
+  <span class="ember" style="left:58%;animation-duration:21s;animation-delay:6s"></span>
+  <span class="ember g" style="left:70%;animation-duration:15s;animation-delay:3s"></span>
+  <span class="ember r" style="left:82%;animation-duration:18s;animation-delay:7s"></span>
+  <span class="ember" style="left:92%;animation-duration:17s;animation-delay:4s"></span>
+
+  <!-- 像素山脊 -->
+  <div class="ridge" style="z-index:0;opacity:.85">
+    <svg viewBox="0 0 1000 200" preserveAspectRatio="none" shape-rendering="crispEdges">
+      <polygon points="0,200 0,90 60,90 60,60 130,60 130,100 200,100 200,50 280,50 280,95 350,95 350,70 430,70 430,110 510,110 510,55 590,55 590,105 660,105 660,75 740,75 740,120 820,120 820,60 900,60 900,110 1000,110 1000,200" fill="#2a2145"/>
+      <polygon points="0,200 0,120 80,120 80,80 150,80 150,130 230,130 230,70 320,70 320,125 400,125 400,85 490,85 490,140 580,140 580,75 670,75 670,130 760,130 760,90 860,90 860,140 950,140 950,95 1000,95 1000,200" fill="#1a1530"/>
+      <polygon points="0,200 0,150 90,150 90,120 170,120 170,160 270,160 270,110 370,110 370,155 470,155 470,125 580,125 580,165 700,165 700,115 810,115 810,160 920,160 920,130 1000,130 1000,200" fill="#0a0b14"/>
+    </svg>
+  </div>
+</section>
+
+<main>
+  <div class="sec-head"><span class="gem"></span><h2>置顶 <span>·</span> PINNED</h2><span class="bar"></span></div>
+  <section class="featured" id="featured"></section>
+
+  <div class="sec-head" id="posts"><span class="gem"></span><h2>最新文章 <span>·</span> LATEST</h2><span class="bar"></span></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div>© 2026 <b>像素灾厄</b> · CALAMITY PIXEL · 由 <b>索琳 SOLARELL</b> 的阳光庇护</div>
+  <div class="f2">像素风格致敬《泰拉瑞亚》与灾厄模组 / 众神之怒 · 由 Claude 生成</div>
+</footer>
+
+<!-- 阅读全文弹层 -->
+<div class="reader" id="reader" role="dialog" aria-modal="true">
+  <div class="reader-panel">
+    <div class="reader-head">
+      <h2 class="reader-title" id="readerTitle"></h2>
+      <button class="reader-close" id="readerClose">← 返回</button>
+    </div>
+    <div class="reader-meta" id="readerMeta"></div>
+    <div class="reader-body md" id="readerBody"></div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
