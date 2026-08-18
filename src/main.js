@@ -164,7 +164,8 @@ document.addEventListener('keydown', function (e) { if (e.key === 'Escape') clos
   const all = document.querySelectorAll(SEL);
   const els = [];
   for (let i = 0; i < all.length; i++) {
-    const n = all[i], p = n.parentElement;
+    const n = all[i];
+    let p = n.parentElement;
     let skip = false;
     while (p && p !== body) {
       if (p.matches && p.matches(SEL)) { skip = true; break; }
