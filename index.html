@@ -25,6 +25,24 @@
     <rect x="8" y="8" width="8" height="8" fill="#ffe08a"/>
     <rect x="10" y="10" width="4" height="4" fill="#fff4c2"/>
   </symbol>
+  <symbol id="pxMoon" viewBox="0 0 16 16" shape-rendering="crispEdges">
+    <rect x="5" y="1" width="5" height="1" fill="#dce4ef"/>
+    <rect x="3" y="2" width="9" height="1" fill="#dce4ef"/>
+    <rect x="2" y="3" width="11" height="1" fill="#dce4ef"/>
+    <rect x="2" y="4" width="10" height="1" fill="#dce4ef"/>
+    <rect x="2" y="5" width="9" height="1" fill="#dce4ef"/>
+    <rect x="2" y="6" width="8" height="1" fill="#dce4ef"/>
+    <rect x="2" y="7" width="7" height="1" fill="#dce4ef"/>
+    <rect x="2" y="8" width="7" height="1" fill="#dce4ef"/>
+    <rect x="2" y="9" width="8" height="1" fill="#dce4ef"/>
+    <rect x="2" y="10" width="9" height="1" fill="#dce4ef"/>
+    <rect x="2" y="11" width="10" height="1" fill="#dce4ef"/>
+    <rect x="2" y="12" width="11" height="1" fill="#dce4ef"/>
+    <rect x="3" y="13" width="9" height="1" fill="#dce4ef"/>
+    <rect x="5" y="14" width="5" height="1" fill="#dce4ef"/>
+    <rect x="5" y="6" width="2" height="1" fill="#b8c2d4"/>
+    <rect x="7" y="10" width="2" height="1" fill="#b8c2d4"/>
+  </symbol>
 </svg>
 
 <div id="splash">
@@ -46,8 +64,8 @@
     <nav>
       <a class="active" href="#">首页</a>
       <a href="#posts">文章</a>
-      <a href="#">归档</a>
-      <a href="#">关于</a>
+      <a href="#archive">归档</a>
+      <a href="#about">关于</a>
     </nav>
     <button class="dn-toggle" id="dnToggle" title="切换昼夜">DAY</button>
   </div>
@@ -88,7 +106,12 @@
   <section class="featured" id="featured"></section>
 
   <div class="sec-head" id="posts"><span class="gem"></span><h2>最新文章 <span>·</span> LATEST</h2><span class="bar"></span></div>
+  <div class="filters" id="filters"></div>
   <div class="grid" id="grid"></div>
+  <div class="empty-hint" id="emptyHint" hidden>该分类下暂时没有文章。</div>
+
+  <div class="sec-head" id="archive"><span class="gem"></span><h2>归档 <span>·</span> ARCHIVE</h2><span class="bar"></span></div>
+  <div class="archive" id="archiveList"></div>
 </main>
 
 <footer>
