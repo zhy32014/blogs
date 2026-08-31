@@ -1,7 +1,8 @@
 ---
 title: 深入 V8：从字节码到 JIT 优化
 date: 2026-08-13
-tags: [前端, V8, 性能]
+category: 前端
+tags: [V8, 性能, JavaScript]
 excerpt: 一段 JavaScript 是如何被解析、编译、再优化成机器码的？从 Ignition 到 TurboFan 的完整链路。
 mins: 15 min
 ---

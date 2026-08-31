@@ -1,7 +1,8 @@
 ---
 title: 后端开发初始阶段技术栈全记录
 date: 2026-08-19
-tags: [后端, Go, 技术栈]
+category: 后端
+tags: [Go, 技术栈, Gin]
 excerpt: 从零搭建一个生产可用的后端服务，我选择了这些「开箱即用」的组件。
 mins: 18 min
 pinned: true

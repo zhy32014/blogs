@@ -1,7 +1,8 @@
 ---
 title: Rust 所有权模型：借用与生命周期入门
 date: 2026-08-10
-tags: [Rust, 系统编程]
+category: 系统编程
+tags: [Rust, 内存安全]
 excerpt: 所有权、借用、生命周期——理解这套规则之后，内存安全就不再是编译器在刁难你。
 mins: 13 min
 ---
